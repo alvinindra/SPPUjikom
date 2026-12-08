@@ -10,7 +10,7 @@ require.config({
     },
     paths: {
         'core': 'js/core',
-        'jquery': 'js/vendors/jquery-3.2.1.min',
+        'jquery': 'js/vendors/jquery-3.7.1.min',
         'bootstrap': 'js/vendors/bootstrap.bundle.min',
         'sparkline': 'js/vendors/jquery.sparkline.min',
         'selectize': 'js/vendors/selectize.min',

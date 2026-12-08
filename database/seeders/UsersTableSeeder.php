@@ -1,11 +1,12 @@
 <?php
 
+namespace Database\Seeders;
+
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Str;
 
-use App\User;
-
+use App\Models\User;
 
 class UsersTableSeeder extends Seeder
 {
@@ -19,7 +20,7 @@ class UsersTableSeeder extends Seeder
         User::create([
             'nama_users'    => 'Administrator',
             'username'      => 'administrator',
-            'password'      => Hash::make('admin4321'),
+            'password'      => 'admin4321',
             'email'         => 'administrator@sppujikom.com',
             'level'         => 'administrator',
             'api_token'     => Str::random(100),
@@ -29,7 +30,7 @@ class UsersTableSeeder extends Seeder
         User::create([
             'nama_users'    => 'Petugas',
             'username'      => 'petugas',
-            'password'      => Hash::make('petugas4321'),
+            'password'      => 'petugas4321',
             'email'         => 'petugas@sppujikom.com',
             'level'         => 'petugas',
             'api_token'     => Str::random(100),

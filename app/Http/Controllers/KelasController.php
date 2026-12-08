@@ -9,7 +9,7 @@ use App\Models\Spp;
 use App\Models\Siswa;
 use App\Models\Kelas;
 use App\Models\Pembayaran;
-use App\User;
+use App\Models\User;
 
 class KelasController extends Controller
 {

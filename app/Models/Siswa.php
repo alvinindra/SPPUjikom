@@ -33,7 +33,7 @@ class Siswa extends Model
 
     public function akun()
     {
-        return $this->hasOne('App\User', 'nis', 'username');
+        return $this->hasOne('App\\Models\\User', 'nis', 'username');
     }
 
     public function pembayaran()
